@@ -1,4 +1,3 @@
-
 if not game:GetService("RunService"):IsClient() then
 	return
 end
